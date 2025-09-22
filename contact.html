@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <title>Sivaganga | Portfolio</title>
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            .icon-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background: #232f3a;
+            border-radius: 50%;
+            color: #fff;
+            font-size: 2rem;
+            transition: background 0.3s, color 0.3s;
+            text-decoration: none;
+        }
+        .icon-link:hover {
+            background: #5c7fa2;
+            color: #fff;
+        }
+        input, textarea {
+            background: #19222b;
+            color: #fff;
+        }
+        input:focus, textarea:focus {
+            outline: 2px solid #5c7fa2;
+        }
+        </style>
+    </head>
+    <body>
+        <section style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh;">
+        <h1 style="margin-bottom: 24px; color: #5c7fa2;">Contact Me</h1>
+        <div class="contact-links" style="display: flex; gap: 32px; margin-bottom: 32px;">
+            <a href="https://www.linkedin.com/in/sivaganga-dineshkumar-072294322" class="icon-link" target="_blank">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/siva-ganga01" class="icon-link" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:sivagangadineshkumar@gmail.com" class="icon-link" target="_blank">
+                <i class="fab fa-google"></i>
+            </a>
+        </div>
+        <form style="display: flex; flex-direction: column; gap: 16px; width: 320px; background: #1a232b; padding: 32px; border-radius: 12px;">
+            <input type="text" placeholder="Your Name" required style="padding: 12px; border-radius: 6px; border: none;">
+            <input type="email" placeholder="Your Email" required style="padding: 12px; border-radius: 6px; border: none;">
+            <textarea placeholder="Your Message" required style="padding: 12px; border-radius: 6px; border: none; resize: vertical;"></textarea>
+            <button type="submit" style="padding: 12px; border-radius: 6px; border: none; background: #5c7fa2; color: #fff; font-weight: bold; cursor: pointer;">Send Message</button>
+        </form>
+    </section>
+    </body>
+</html>

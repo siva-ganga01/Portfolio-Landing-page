@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <title>Sivaganga | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #000000;
+      color: #ffffff;
+      line-height: 1.6;
+      background: linear-gradient(to right, #010203, #192d34, #23414e);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: #000000;
+    }
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      font-family: cursive;
+    }
+    .btn {
+      background-color: rgb(50, 75, 100);
+      color: rgb(255, 255, 255);
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background-color: rgb(92, 127, 162);
+    }
+    /* .btn.outline {
+      background-color: transparent;
+      border: 2px solid rgb(61, 92, 124);
+      color: rgb(92, 127, 162);
+      padding: 10px 20px;
+      text-decoration: none;
+    
+    } 
+    .btn.outline:hover {
+      background-color: rgb(92, 127, 162);
+      color: rgb(255, 255, 255);
+    } */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 90px;
+    }
+    .hero-text {
+      flex: 1 1 50%;
+    }
+    .hero-text h1 {
+      font-size: 50px;
+      margin-bottom: 50px;
+    }
+    .hero-text p {
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 15px;
+    }
+    .hero-image {
+      flex: 1 1 40%;
+      text-align: center;
+    }
+    .hero-image img {
+      max-width: 70%;
+      height: auto;
+      border-radius: 50%;
+
+    }
+    .hero-image img:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s ease;
+    }
+    .contact-links {
+        display: flex;
+        gap: 24px;
+        margin-top: 10px;
+    }
+    .icon-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 45px;
+        height: 45px;
+        background: #1a232b;
+        border-radius: 50%;
+        color: #fff;
+        font-size: 2rem;
+        transition: background 0.3s, color 0.3s;
+        text-decoration: none;
+    }
+    .icon-link:hover {
+        background: #5c7fa2;
+        color: #fff;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+    }
+    a {
+      color: #1b5660;
+    }
+
+    .hero-text h1 {
+        animation: fadeInUp 1s ease-out;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">SG</div>
+      <a href="contact.html" class="btn">Contact Me</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Hi, I'm <span style="color:rgb(92, 127, 162);">SIVAGANGA</span></h1>
+      <p>Aspiring Full-Stack Developer | Passionate about Coding & Design</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">Explore My Portfolio</a>
+        <!-- <a href="#contact" class="btn outline">Hire Me</a> -->
+      </div>
+      <br>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/sivaganga-dineshkumar-072294322" class="icon-link" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/siva-ganga01" class="icon-link" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:sivagangadineshkumar@gmail.com" class="icon-link" target="_blank"><i class="fab fa-google"></i></a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="MY Passport size photo.jpg" alt="Sivaganga's Profile Photo" />
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Sivaganga | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
